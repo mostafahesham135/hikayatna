@@ -28,7 +28,7 @@
 | c3.mp4 | 6043525 | مضاف عليه خلفية موسيقية هادئة |
 
 ## خطوط
-Amiri و IBM Plex Sans Arabic تحت SIL Open Font License 1.1 (الملف `assets/fonts/OFL.txt`).
+Amiri و IBM Plex Sans Arabic تحت SIL Open Font License 1.1 (`assets/fonts/OFL-Amiri.txt` و `assets/fonts/OFL-IBMPlexSansArabic.txt`).
 
 ## صوت
 `assets/audio/theme.mp3` عيّنة توضيحية، مش مشمولة في الترخيص. لازم تتستبدل قبل البيع.
